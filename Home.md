@@ -1,4 +1,4 @@
-Welcome to the Trucking-source wiki!
+Welcome to Trucking-Hub.com dev site.
 
 ## 9/1/2015
 Developed the initial features: 

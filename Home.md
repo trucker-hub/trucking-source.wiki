@@ -1,11 +1,11 @@
 Welcome to Trucking-Hub.com dev site.
 
 ## 9/1/2015
-Developed the initial features: 
-* add/delete/edit of a FTL load.
-* add/delete/edit of a trucking company
-* edit ftl rates,
-* import of ftl rates via Excel
+**Developed the initial features: **
+*** add/delete/edit of a FTL load.**
+*** add/delete/edit of a trucking company**
+*** edit ftl rates,**
+*** import of ftl rates via Excel**
 
 Plan for September
 

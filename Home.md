@@ -1,14 +1,45 @@
 Welcome to the Trucking-source wiki!
 
-Several design questions
+## 9/1/2015
+Developed the initial features: 
+* add/delete/edit of a FTL load.
+* add/delete/edit of a trucking company
+* edit ftl rates,
+* import of ftl rates via Excel
 
-## Should the requests be saved
+Plan for September
 
-Reasons for Yes: 
-* we can ask users to create requests, then sourcing can be performed later or by operators.
-* we can associate a request to a sourcing result, or DO.
+* add form validation in FTL page
+* add a feature of generating a better title for a load.
+* complete a sourcing feature for FTL:
+** identify trucking companies
+** calculate basis rate
+** assign a trucking company to a load
+** generate a DO form.
 
-## Should the sourcing resource be stored?
 
-Reasons for Yes: it can speed up query, 
-Reasons for No: it might create a lot of documents without benefits of any reuse
+Plan for October
+* add/edit/delete LTL load
+* add/edit/delete LTL rates for trucking companies
+* support sourcing of LTL
+** identify trucking companies
+** calculate basis rate
+** assign a trucking company to a load
+** generate a DO form.
+
+Plan for November
+* add/edit/delete Air load
+* add/edit/delete Air rates for trucking companies
+* support sourcing of Air
+** identify trucking companies
+** calculate basis rate
+** assign a trucking company to a load
+** generate a DO form.
+
+Plan for December
+
+* Populate the trucking companies database
+* Open it to a few clients for trial testing
+* Feedback collection and analysis
+* Web site improvement based on feedback.
+

@@ -9,12 +9,12 @@ Welcome to Trucking-Hub.com dev site.
 
 Plan for September
 
-* add form validation in FTL page
-* add a feature of generating a better title for a load.
+* add form validation in FTL page (DONE)
+* add a feature of generating a better title for a load (IGNORE)
 * complete a sourcing feature for FTL:
-**** identify trucking companies**
-**** calculate basis rate and extra charges**
-**** assign a trucking company to a load**
+** identify trucking companies (DONE)
+** calculate basis rate and extra charges (DONE)
+** assign a trucking company to a load (DONE)
 ** generate a DO form.
 
 

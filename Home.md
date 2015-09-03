@@ -12,10 +12,10 @@ Plan for September
 * add form validation in FTL page (DONE)
 * add a feature of generating a better title for a load (IGNORE)
 * complete a sourcing feature for FTL:
-** identify trucking companies (DONE)
-** calculate basis rate and extra charges (DONE)
-** assign a trucking company to a load (DONE)
-** generate a DO form.
+-* identify trucking companies (DONE)
+-* calculate basis rate and extra charges (DONE)
+-* assign a trucking company to a load (DONE)
+-* generate a DO form.
 
 
 Plan for October

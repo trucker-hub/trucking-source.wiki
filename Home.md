@@ -15,11 +15,11 @@ Plan for September
 *1. identify trucking companies (DONE)
 *1. calculate basis rate and extra charges (DONE)
 *1. assign a trucking company to a load (DONE)
-*1. generate a DO form.
+*1. generate a DO form (DONE)
 
 
 Plan for October
-* add/edit/delete LTL load
+* add/edit/delete LTL load (In progress)
 * add/edit/delete LTL rates for trucking companies
 * support sourcing of LTL
 ** identify trucking companies

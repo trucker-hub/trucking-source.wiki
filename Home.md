@@ -12,20 +12,20 @@ Plan for September
 * add form validation in FTL page (**DONE**)
 * add a feature of generating a better title for a load (**IGNORE**)
 * complete a sourcing feature for FTL:
-** identify trucking companies (**DONE**)
-*1. calculate basis rate and extra charges (**DONE**)
-*1. assign a trucking company to a load (**DONE**)
-*1. generate a DO form (**DONE**)
+* identify trucking companies (**DONE**)
+* calculate basis rate and extra charges (**DONE**)
+* assign a trucking company to a load (**DONE**)
+* generate a DO form (**DONE**)
 
 
 Plan for October
 * add/edit/delete LTL load (**DONE**)
 * add/edit/delete LTL rates for trucking companies (**DONE**)
 * support sourcing of LTL
-** identify trucking companies
-** calculate basis rate
-** assign a trucking company to a load
-** generate a DO form.
+* identify trucking companies
+* calculate basis rate
+* assign a trucking company to a load
+* generate a DO form.
 
 Plan for November
 * add/edit/delete Air load (**DONE**)

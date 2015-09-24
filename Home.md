@@ -9,18 +9,18 @@ Welcome to Trucking-Hub.com dev site.
 
 Plan for September
 
-* add form validation in FTL page (DONE)
-* add a feature of generating a better title for a load (IGNORE)
+* add form validation in FTL page (**DONE**)
+* add a feature of generating a better title for a load (**IGNORE**)
 * complete a sourcing feature for FTL:
-*1. identify trucking companies (DONE)
-*1. calculate basis rate and extra charges (DONE)
-*1. assign a trucking company to a load (DONE)
-*1. generate a DO form (DONE)
+*1. identify trucking companies (**DONE**)
+*1. calculate basis rate and extra charges (**DONE**)
+*1. assign a trucking company to a load (**DONE**)
+*1. generate a DO form (**DONE**)
 
 
 Plan for October
-* add/edit/delete LTL load (In progress)
-* add/edit/delete LTL rates for trucking companies
+* add/edit/delete LTL load (**DONE**)
+* add/edit/delete LTL rates for trucking companies (**DONE**)
 * support sourcing of LTL
 ** identify trucking companies
 ** calculate basis rate
@@ -28,8 +28,8 @@ Plan for October
 ** generate a DO form.
 
 Plan for November
-* add/edit/delete Air load
-* add/edit/delete Air rates for trucking companies
+* add/edit/delete Air load (**DONE**)
+* add/edit/delete Air rates for trucking companies (**DONE**)
 * support sourcing of Air
 ** identify trucking companies
 ** calculate basis rate

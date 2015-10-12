@@ -28,14 +28,14 @@ Plan for September
 * add/edit/delete Air load (**DONE**)
 * add/edit/delete Air rates for trucking companies (**DONE**)
 * support sourcing of Air (DONE)
-** identify trucking companies (DONE)
-** calculate basis rate (DONE)
-** assign a trucking company to a load (DONE)
-** generate a DO form.(DONE)
-* Print PDF
-* Send Emails for DO, Invoice.
+* identify trucking companies (DONE)
+* calculate basis rate (DONE)
+* assign a trucking company to a load (DONE)
+* generate a DO form.(DONE)
+* Print PDF(DONE)
+* Send Emails for DO, Invoice (DONE).
 
-Plan for Octor
+Plan for October
 
 * Populate the trucking companies database
 * Open it to a few clients for trial testing

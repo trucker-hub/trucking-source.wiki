@@ -37,6 +37,7 @@ Plan for September
 
 Plan for October
 
+* Add activity log to load (sourced, sending DO, sending invoice, payment, etc) 
 * Populate the trucking companies database
 * Open it to a few clients for trial testing
 * Feedback collection and analysis

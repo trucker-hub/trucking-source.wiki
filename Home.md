@@ -38,11 +38,17 @@ Plan for September
 Plan for December
 * Populate the trucking companies database (Infinity Express, BDL, BDI, Proline, NJ)
 
-Plan for Janurary
+Plan for January
 
-* Add activity log to load (sourced, sending DO, sending invoice, payment, etc) 
-* Open it to a few clients for trial testing
+* Add activity log to load (sourced, sending DO, sending invoice, payment, etc), **Postponed** 
+* Open it to a few clients for trial testing, **Postponed** 
 * Feedback collection and analysis
 * Web site improvement based on feedback.
+* Added about 11 local trucking companies (**DONE**)
 
+Plan for February
 
+* Add exploring next weight tier rate to look for cheaper rate
+* Look for business development partner
+ 
+ 

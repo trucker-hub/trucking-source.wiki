@@ -5,13 +5,13 @@ Motivation for Trucking-Hub.com
 * Enables small trucking companies to advertise their competitive rates
 * Allows shippers to compare rates from many trucking companies. 
 * Business model
-1. provides free listing of small trucking companies
-1. provide free quote and quote comparison for FTL, LTL and Air loads
-1. shipper can select a trucking company based on the quote, then Trucking-Hub.com charges shipper a small fee for arranging the trucking service.
-1. the services provided by Trucking-Hub.com are:
-*1. finds the best quotes offered by small trucking companies in Trucking-Hub.com 
-*1. sends DO to trucking companies via email.
-*1. allows shippers to track the status of their loads  
+1.  provides free listing of small trucking companies
+1.  provide free quote and quote comparison for FTL, LTL and Air loads
+1.  shipper can select a trucking company based on the quote, then Trucking-Hub.com charges shipper a small fee for arranging the trucking service.
+1.  the services provided by Trucking-Hub.com are:
+*1.  finds the best quotes offered by small trucking companies in Trucking-Hub.com 
+*1.  sends DO to trucking companies via email.
+*1.  allows shippers to track the status of their loads  
 
 
 ## 9/1/2015

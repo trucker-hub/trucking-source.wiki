@@ -51,4 +51,8 @@ Plan for February
 * Add exploring next weight tier rate to look for cheaper rate
 * Look for business development partner to recruit more local trucking companies
  
- 
+Plan for March
+
+* Personalization for Shipper
+* Workflow optimization
+* Email flow optimization 

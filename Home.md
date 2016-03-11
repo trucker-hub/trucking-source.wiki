@@ -62,7 +62,7 @@ Plan for January
 
 Plan for February
 
-* Add exploring next weight tier rate to look for cheaper rate
+* Add exploring next weight tier rate to look for cheaper rate (**DONE**)
 * Look for business development partner to recruit more local trucking companies
  
 Plan for March

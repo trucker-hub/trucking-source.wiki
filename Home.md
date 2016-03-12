@@ -67,6 +67,10 @@ Plan for February
  
 Plan for March
 
-* Personalization for Shipper
+* Personalization for Shipper: 
+** Dashboard for the shipper after login
+** Last N "from" locations
+** Last N "to" locations
+
 * Workflow optimization
 * Email flow optimization 

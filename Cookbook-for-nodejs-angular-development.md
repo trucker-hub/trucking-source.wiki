@@ -9,5 +9,9 @@ ncu --packageManager bower
 
 Assume you have updated bower.json, you can simply run "bower install".
 
+### How to add SSL on OpenShift for Godaddy
+
+http://www.chrisjmendez.com/2016/04/06/how-to-create-an-ssl-certificate-on-openshift-for-godaddy/
+
 
 

@@ -1,5 +1,6 @@
-1. Updated node.js to version 7 and NPM to 4.0
-https://blog.openshift.com/any-version-of-nodejs-you-want-in-the-cloud-openshift-does-it-paas-style/
+1. Updated node.js to version 6.9.4 and NPM to 3.10.10
+
+https://github.com/ramr/nodejs-custom-version-openshift
 
 Actual Nodejs is 
 https://github.com/ramr/nodejs-custom-version-openshift

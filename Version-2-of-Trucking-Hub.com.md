@@ -15,3 +15,8 @@ After the push is completed, open "http://dev-truckinghub.rhcloud.com/" and it s
 
 Now delete the dev directory, because it's useless from this point on.
 
+## 3. RHC Common Commands
+
+* rhc show-app dev --gears quota
+* 
+

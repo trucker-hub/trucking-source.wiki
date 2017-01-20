@@ -7,11 +7,11 @@ https://github.com/ramr/nodejs-custom-version-openshift
 
 2. Installing Nodejs 6.9.4 on OpenShift 
 
-rhc app create dev -s -t nodejs # create an OpenShift app "dev" with the nodejs 0.10
-git remote add upstream -m master git://github.com/ramr/nodejs-custom-version-openshift.git
-git pull -s recursive -X theirs upstream master --allow-unrelated-histories
-git commit . -m 'use nodejs 6.9.4'
-git push
+* rhc app create dev -s -t nodejs # create an OpenShift app "dev" with the nodejs 0.10
+* git remote add upstream -m master git://github.com/ramr/nodejs-custom-version-openshift.git
+* git pull -s recursive -X theirs upstream master --allow-unrelated-histories
+* git commit . -m 'use nodejs 6.9.4'
+* git push
 
 After the push is completed, open "http://dev-truckinghub.rhcloud.com/" and it should display a new placeholder page saying "Welcome To OpenShift - <Your Custom Node.Js Version Here>".
 
